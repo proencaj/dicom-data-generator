@@ -1,0 +1,6 @@
+services:
+  generator:
+    build: .
+    volumes:
+      - ./input:/data/input
+      - ./output:/data/output
